@@ -1,0 +1,38 @@
+# Built outputs
+/build/
+app/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+gen/
+bin/
+out/
+captures/
+
+# Gradle
+.gradle/
+/.gradle/
+gradle-app.setting
+
+# Local configuration (paths, SDK, credentials)
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+._*
+__MACOSX/
+
+# Signing material
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# Python
+__pycache__/
